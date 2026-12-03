@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f3efe6;
+  --color-ink: #1c1915;
+  --color-card: #fbf8f3;
+  --color-line: #e3dacb;
+  --color-up: #c5161d;
+  --color-down: #0d7a45;
+  --color-muted: #6f675d;
+  --color-stamp: #8d2a24;
+  --font-sans: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "PMingLiU", "Songti TC", serif;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(197, 22, 29, 0.05), transparent 28rem),
+    var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+button, input {
+  font-family: inherit;
+}
